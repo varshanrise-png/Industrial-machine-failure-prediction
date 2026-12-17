@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary browser / PDF render artifacts
+.pdf-render-profile/
+PROJECT_REPORT_preview.html
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
